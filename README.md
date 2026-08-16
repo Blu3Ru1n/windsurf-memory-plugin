@@ -1,3 +1,5 @@
+
+
 # Windsurf Memory Plugin
 
 This plugin extends Windsurf's built-in LLM capabilities by adding persistent, project-specific memory. It enables a pseudo-infinite context window by maintaining and intelligently retrieving relevant context for each project.
@@ -20,7 +22,7 @@ This plugin extends Windsurf's built-in LLM capabilities by adding persistent, p
 1. Clone this repository
 2. Run `npm install` to install dependencies
 3. Run `npm run build` to compile TypeScript
-4. Copy the compiled files to your Windsurf extensions directory
+4. Copy the compiled `dist` directory to your Windsurf extensions directory
 
 ## Usage
 
